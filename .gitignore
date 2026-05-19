@@ -1,0 +1,4 @@
+archives/
+base64_files/
+__pycache__/
+*.pyc
